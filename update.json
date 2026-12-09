@@ -1,0 +1,11 @@
+{
+  "version": "v26.12",
+  "versionCode": 26120600,
+  "downloadUrl": "http://202.189.16.90:11451/api/v1/update/file",
+  "localFilePath": "Qualcomm_GPU_Tools_WinUI3.exe",
+  "mirrors": [
+    "http://202.189.16.90:11451/api/v1/update/file"
+  ],
+  "releaseNotes": "本地分发版本。",
+  "forceUpdate": false
+}
