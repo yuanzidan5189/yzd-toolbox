@@ -1,10 +1,13 @@
 {
   "version": "v26.12",
   "versionCode": 26120600,
-  "downloadUrl": "http://202.189.16.90:11451/api/v1/update/file",
-  "localFilePath": "Qualcomm_GPU_Tools_WinUI3.exe",
+  "downloadUrl": "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12/YzdToolbox_v26.12_Setup.exe",
+  "localFilePath": "YzdToolbox_v26.12_Setup.exe",
   "mirrors": [
-    "http://202.189.16.90:11451/api/v1/update/file"
+    "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12/YzdToolbox_v26.12_Setup.exe",
+    "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12/YzdToolbox_v26.12_Setup.exe",
+    "https://hk.gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12/YzdToolbox_v26.12_Setup.exe",
+    "https://gh.llkk.cc/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12/YzdToolbox_v26.12_Setup.exe"
   ],
   "releaseNotes": "本地分发版本。",
   "forceUpdate": false
