@@ -1,0 +1,18 @@
+{
+  "announcements": [
+    {
+      "severity": "Success",
+      "title": "版本更新",
+      "message": "袁紫淡工具箱 v26.12 已上线。",
+      "isClosable": false,
+      "icon": "Success"
+    },
+    {
+      "severity": "Informational",
+      "title": "本地后端",
+      "message": "当前内容由本机后端下发，公告、密码、更新通道均可自行维护。",
+      "isClosable": false,
+      "icon": "Info"
+    }
+  ]
+}
