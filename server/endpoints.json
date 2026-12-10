@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10T05:10:00Z",
+  "updated": "2026-12-10T13:15:45.3531574+08:00",
   "note": "上游候选列表；客户端转发器自动探测，选第一个健康的上游",
   "endpoints": [
-    { "host": "2408:825c:7e21:86c3::afa", "port": 80, "note": "本机公网IPv6直连" },
-    { "host": "2408-825c-7e21-86c3--afa.sslip.io", "port": 80, "note": "sslip.io 免账号域名" }
+    { "host": "dogs-additions-moisture-romance.trycloudflare.com", "port": 443, "tls": true, "note": "Cloudflare 隧道（公网 HTTPS，已实测）" },
+    { "host": "2408:825c:7e21:86c3::afa", "port": 80, "note": "本机公网IPv6直连（需光猫放行入站）" }
   ]
 }
