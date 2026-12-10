@@ -1,18 +1,18 @@
 {
-    "updated":  "2026-12-10T06:42:18Z",
+    "updated":  "2026-12-10T06:52:50Z",
     "note":  "上游候选列表；客户端转发器自动探测，选第一个健康的上游",
     "endpoints":  [
                       {
-                          "host":  "b383479ddae2ea66-171-38-35-90.serveousercontent.com",
+                          "host":  "cf471524031a8b5d-171-38-35-90.serveousercontent.com",
                           "port":  443,
                           "tls":  true,
-                          "note":  "serveo 会话B"
+                          "note":  "serveo 隧道（公网 HTTPS）"
                       },
                       {
-                          "host":  "9bdb3e019d9f53ff-171-38-35-90.serveousercontent.com",
+                          "host":  "dogs-additions-moisture-romance.trycloudflare.com",
                           "port":  443,
                           "tls":  true,
-                          "note":  "serveo 会话A"
+                          "note":  "Cloudflare 隧道（备用）"
                       }
                   ]
 }
