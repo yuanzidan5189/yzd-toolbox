@@ -1,0 +1,8 @@
+袁紫淡工具箱 · 公告
+
+一、本工具箱为自研客户端，不再依赖原作者的任何文件。
+二、当前支持机型：小米 13 系列、小米 14 系列、小米 15 系列、Redmi K60/K70/K80 系列、
+    小米 MIX Fold 3/4、MIX Flip、Civi 4 Pro、Redmi Turbo 3、Pad 6/6S/7 系列，共 27 个机型。
+三、已移除全部 Bootloader 解锁类功能，仅保留降级与线刷能力。
+四、所有降级小包与工厂 ABL 均托管在 GitHub Releases，下载走镜像加速。
+五、遇到问题请反馈日志文件：C:\YuanzidanToolbox\Log\Downgrade_*.log
