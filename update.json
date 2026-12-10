@@ -1,16 +1,16 @@
 {
-  "version": "v26.12",
-  "versionCode": 26120600,
-  "asset": "YzdToolbox_v26.12_Setup.exe",
-  "size": 481781737,
-  "md5": "83fc87c3aea0d93d2a276ad1ab6b7b0e",
-  "notes": "第 9 次修订：新增启动密码验证、修复 BOM 导致的密码失效与页面闪退、管理台图标统一",
+  "version": "v26.13",
+  "versionCode": 26130000,
+  "asset": "YzdToolbox_v26.13.zip",
+  "size": 228056421,
+  "md5": "0569ff4e075bc25e0df565920df01e78",
+  "notes": "v26.13（第 9 次修订）\n1. 便携版安装包：解压即用，setup.bat 一键初始化环境\n2. 新增：每次启动强制验证云端密码\n3. 修复：配置文件 BOM 导致密码失效与降级页闪退\n4. 修复：已下载文件页在大目录下卡死\n5. 优化：管理台标题栏与任务栏图标统一\n6. 机型精简为 27 个",
   "urls": [
-    "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12/YzdToolbox_v26.12_Setup.exe",
-    "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12/YzdToolbox_v26.12_Setup.exe",
-    "https://gh.llkk.cc/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12/YzdToolbox_v26.12_Setup.exe"
+    "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.13/YzdToolbox_v26.13.zip",
+    "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.13/YzdToolbox_v26.13.zip",
+    "https://gh.llkk.cc/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.13/YzdToolbox_v26.13.zip"
   ],
   "updaterVersion": "1.4",
   "updaterUrl": "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/YzdUpdater.exe",
-  "updaterMd5": "c7975bdec4acf8f4ed507f135c120de9"
+  "updaterMd5": "24952292b868b6f50b8f82173457ecb7"
 }
