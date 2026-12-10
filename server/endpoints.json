@@ -1,9 +1,9 @@
 {
-    "updated":  "2026-12-10T07:14:51Z",
+    "updated":  "2026-12-10T07:25:51Z",
     "note":  "上游候选列表；客户端转发器自动探测，选第一个健康的上游",
     "endpoints":  [
                       {
-                          "host":  "daa4eaa3d895a34c-171-38-35-90.serveousercontent.com",
+                          "host":  "86c735f34ee71b55-171-38-35-90.serveousercontent.com",
                           "port":  443,
                           "tls":  true,
                           "note":  "serveo 隧道（公网 HTTPS）"
