@@ -1,0 +1,434 @@
+{
+  "aurora": {
+    "pkgSize": 68750278,
+    "pkgMd5": "a28603dfacf524525785cdfb292ccede",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/aurora_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/aurora_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/aurora_DowngradePackage.7z"
+    ],
+    "ablSize": 294712,
+    "ablMd5": "71af40b113488ff65772724428cf78c2",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/aurora_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/aurora_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/aurora_abl.elf"
+    ]
+  },
+  "babylon": {
+    "pkgSize": 74649053,
+    "pkgMd5": "f0db15de558c144dea7406dc26317f3e",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/babylon_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/babylon_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/babylon_DowngradePackage.7z"
+    ],
+    "ablSize": 229176,
+    "ablMd5": "868d167860f28a765316f2d8aa12796c",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/babylon_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/babylon_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/babylon_abl.elf"
+    ]
+  },
+  "chenfeng": {
+    "pkgSize": 70431759,
+    "pkgMd5": "4ed9730054e8a7d52d776c24859e3b40",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/chenfeng_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/chenfeng_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/chenfeng_DowngradePackage.7z"
+    ],
+    "ablSize": 274232,
+    "ablMd5": "dd98d3e93ee4a530d561ee845af1a247",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/chenfeng_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/chenfeng_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/chenfeng_abl.elf"
+    ]
+  },
+  "dada": {
+    "pkgSize": 78110971,
+    "pkgMd5": "9c46941fe9cfad61fc24445ba40439e6",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/dada_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/dada_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/dada_DowngradePackage.7z"
+    ],
+    "ablSize": 294712,
+    "ablMd5": "9b30d08681af0818b4cb69cbeea56c48",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/dada_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/dada_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/dada_abl.elf"
+    ]
+  },
+  "diting": {
+    "pkgSize": 111179445,
+    "pkgMd5": "f054146b5ecebb587bb3bea08744b842",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/diting_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/diting_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/diting_DowngradePackage.7z"
+    ],
+    "ablSize": 204120,
+    "ablMd5": "ac63cc65d3f4f0bbde3097b1aaafffd1",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/diting_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/diting_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/diting_abl.elf"
+    ]
+  },
+  "fuxi": {
+    "pkgSize": 71552709,
+    "pkgMd5": "f146b17af7ed59cd6829cc6bef47bb7f",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/fuxi_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/fuxi_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/fuxi_DowngradePackage.7z"
+    ],
+    "ablSize": 216888,
+    "ablMd5": "65619088414aa1b3cd9406e559a74f90",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/fuxi_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/fuxi_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/fuxi_abl.elf"
+    ]
+  },
+  "goku": {
+    "pkgSize": 73232471,
+    "pkgMd5": "7b9b5292e32ebf032a2753b1e4080d4f",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/goku_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/goku_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/goku_DowngradePackage.7z"
+    ],
+    "ablSize": 8388608,
+    "ablMd5": "16664c1e01fef25e42d4e00a39b2bb2a",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/goku_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/goku_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/goku_abl.elf"
+    ]
+  },
+  "haotian": {
+    "pkgSize": 77941960,
+    "pkgMd5": "b813650386a89cd9fcde20a88d80deeb",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/haotian_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/haotian_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/haotian_DowngradePackage.7z"
+    ],
+    "ablSize": 294712,
+    "ablMd5": "c5f3eebd45bc174bd22c50888c4f940c",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/haotian_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/haotian_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/haotian_abl.elf"
+    ]
+  },
+  "houji": {
+    "pkgSize": 73572925,
+    "pkgMd5": "c17976763a3ff79e95629650c8f1db61",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/houji_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/houji_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/houji_DowngradePackage.7z"
+    ],
+    "ablSize": 241464,
+    "ablMd5": "c138d46fb3426db4a4cfd13f8bcb2bd2",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/houji_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/houji_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/houji_abl.elf"
+    ]
+  },
+  "ingres": {
+    "pkgSize": 100499574,
+    "pkgMd5": "457d025e9072cf77b2f900439040fab1",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ingres_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ingres_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ingres_DowngradePackage.7z"
+    ],
+    "ablSize": 203820,
+    "ablMd5": "c66f83575571b31acf85f323e10221c7",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ingres_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ingres_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ingres_abl.elf"
+    ]
+  },
+  "ishtar": {
+    "pkgSize": 75123875,
+    "pkgMd5": "324dd77f319900748835d70b3b8a43a4",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ishtar_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ishtar_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ishtar_DowngradePackage.7z"
+    ],
+    "ablSize": 220984,
+    "ablMd5": "d0f0df11db0ea5ccefc297bf22f5bcac",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ishtar_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ishtar_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ishtar_abl.elf"
+    ]
+  },
+  "manet": {
+    "pkgSize": 73630973,
+    "pkgMd5": "827dd9712209a3cb0b59dae7e880cbdb",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/manet_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/manet_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/manet_DowngradePackage.7z"
+    ],
+    "ablSize": 241464,
+    "ablMd5": "344e1e07c3df74e0391769afa6f2d61a",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/manet_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/manet_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/manet_abl.elf"
+    ]
+  },
+  "miro": {
+    "pkgSize": 78120086,
+    "pkgMd5": "474aeaf5ae712f79321bb2ba415a96f4",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/miro_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/miro_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/miro_DowngradePackage.7z"
+    ],
+    "ablSize": 294712,
+    "ablMd5": "9b30d08681af0818b4cb69cbeea56c48",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/miro_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/miro_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/miro_abl.elf"
+    ]
+  },
+  "mondrian": {
+    "pkgSize": 94769719,
+    "pkgMd5": "8cbc27660a49c13addb04edb68ddd01d",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/mondrian_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/mondrian_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/mondrian_DowngradePackage.7z"
+    ],
+    "ablSize": 204120,
+    "ablMd5": "dda74f04c0635de448cf6c30615dc0f6",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/mondrian_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/mondrian_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/mondrian_abl.elf"
+    ]
+  },
+  "muyu": {
+    "pkgSize": 74097664,
+    "pkgMd5": "780f081b9c1c901b0de61843d56c1203",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/muyu_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/muyu_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/muyu_DowngradePackage.7z"
+    ],
+    "ablSize": 298808,
+    "ablMd5": "aaef68e49584dff782199e22318af7ec",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/muyu_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/muyu_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/muyu_abl.elf"
+    ]
+  },
+  "nuwa": {
+    "pkgSize": 73046647,
+    "pkgMd5": "f059ad03246922fa9ada3bd96ca5c955",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/nuwa_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/nuwa_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/nuwa_DowngradePackage.7z"
+    ],
+    "ablSize": 216888,
+    "ablMd5": "420bcfdff77c24a14cd301b3cffdf2a9",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/nuwa_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/nuwa_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/nuwa_abl.elf"
+    ]
+  },
+  "peridot": {
+    "pkgSize": 71930445,
+    "pkgMd5": "5a10c56935c0c96d93d4f35e94082c76",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/peridot_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/peridot_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/peridot_DowngradePackage.7z"
+    ],
+    "ablSize": 274232,
+    "ablMd5": "317dc5c49e50bb05313cf71b58ffa273",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/peridot_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/peridot_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/peridot_abl.elf"
+    ]
+  },
+  "ruyi": {
+    "pkgSize": 74307265,
+    "pkgMd5": "47e9f23a4e7cba3e8e068415b593ba30",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ruyi_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ruyi_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ruyi_DowngradePackage.7z"
+    ],
+    "ablSize": 294712,
+    "ablMd5": "3806a27695be0d2f0fd9d307042df1bd",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ruyi_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ruyi_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/ruyi_abl.elf"
+    ]
+  },
+  "sheng": {
+    "pkgSize": 78670879,
+    "pkgMd5": "8344dcb06b50859c41df85a25c1f0b04",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/sheng_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/sheng_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/sheng_DowngradePackage.7z"
+    ],
+    "ablSize": 233272,
+    "ablMd5": "cf9e4bd2903bd9886ca07a75b620313f",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/sheng_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/sheng_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/sheng_abl.elf"
+    ]
+  },
+  "shennong": {
+    "pkgSize": 73657818,
+    "pkgMd5": "52d1946b696763fd41b1d54807696788",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/shennong_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/shennong_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/shennong_DowngradePackage.7z"
+    ],
+    "ablSize": 241464,
+    "ablMd5": "75e42d0efa2c6261c4f09f4e0a6d89f3",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/shennong_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/shennong_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/shennong_abl.elf"
+    ]
+  },
+  "socrates": {
+    "pkgSize": 73413138,
+    "pkgMd5": "28ec974923be37fc40b0c5ac41b5616f",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/socrates_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/socrates_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/socrates_DowngradePackage.7z"
+    ],
+    "ablSize": 216888,
+    "ablMd5": "cc24d8c158f1a47fe5cd131521e8f65a",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/socrates_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/socrates_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/socrates_abl.elf"
+    ]
+  },
+  "uke": {
+    "pkgSize": 73795486,
+    "pkgMd5": "063b0eff188eb00f7d466c2a3a99e84e",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/uke_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/uke_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/uke_DowngradePackage.7z"
+    ],
+    "ablSize": 298808,
+    "ablMd5": "9e124597b5ec85c2b1dc9219ea6ae72f",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/uke_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/uke_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/uke_abl.elf"
+    ]
+  },
+  "vermeer": {
+    "pkgSize": 76980355,
+    "pkgMd5": "b522d756ab8f9a757f1583228380d593",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/vermeer_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/vermeer_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/vermeer_DowngradePackage.7z"
+    ],
+    "ablSize": 8388608,
+    "ablMd5": "ee1a0192c324a7a2442d8a021e2fc2da",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/vermeer_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/vermeer_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/vermeer_abl.elf"
+    ]
+  },
+  "xuanyuan": {
+    "pkgSize": 79192083,
+    "pkgMd5": "e47bc27d5d2ec7d999ae90920d506b4a",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/xuanyuan_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/xuanyuan_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/xuanyuan_DowngradePackage.7z"
+    ],
+    "ablSize": 335672,
+    "ablMd5": "8e74a365f6419891d87451e22e4f157b",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/xuanyuan_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/xuanyuan_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/xuanyuan_abl.elf"
+    ]
+  },
+  "yudi": {
+    "pkgSize": 109296265,
+    "pkgMd5": "6c494ba927609b2ba080a57987a8d013",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/yudi_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/yudi_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/yudi_DowngradePackage.7z"
+    ],
+    "ablSize": 204120,
+    "ablMd5": "1ba52efc63d77d49f13fba861417ff2a",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/yudi_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/yudi_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/yudi_abl.elf"
+    ]
+  },
+  "zeus": {
+    "pkgSize": 100598419,
+    "pkgMd5": "08d370ab632788c636256e36e8146374",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/zeus_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/zeus_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/zeus_DowngradePackage.7z"
+    ],
+    "ablSize": 203820,
+    "ablMd5": "939b72d662b7de55fe42c6362a983a91",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/zeus_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/zeus_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/zeus_abl.elf"
+    ]
+  },
+  "zorn": {
+    "pkgSize": 99271313,
+    "pkgMd5": "fca24d31bf412c35938da1dbae5b05e2",
+    "pkgUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/zorn_DowngradePackage.7z",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/zorn_DowngradePackage.7z",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/zorn_DowngradePackage.7z"
+    ],
+    "ablSize": 298808,
+    "ablMd5": "89031dcaf09e6c3dda40418995af9300",
+    "ablUrls": [
+      "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/zorn_abl.elf",
+      "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/zorn_abl.elf",
+      "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/zorn_abl.elf"
+    ]
+  }
+}
