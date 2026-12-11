@@ -1,17 +1,14 @@
 {
-  "version": "v26.12",
-  "versionCode": 26120600,
-  "asset": "YzdToolbox_v26.13.zip",
-  "size": 228907165,
-  "md5": "f633e86470a36435c190be81493e8f87",
-  "notes": "v26.13（第 9 次修订）\n1. 便携版安装包：解压即用，setup.bat 一键初始化环境\n2. 新增：每次启动强制验证云端密码\n3. 修复：配置文件 BOM 导致密码失效与降级页闪退\n4. 修复：已下载文件页在大目录下卡死\n5. 优化：管理台标题栏与任务栏图标统一\n6. 机型精简为 27 个",
+  "version": "v26.14",
+  "versionCode": 26140100,
+  "asset": "YzdToolbox_v26.14.zip",
+  "size": 227689739,
+  "md5": "339a5e76687484d7830a8b12b3a71db0",
+  "notes": "v26.14\n1. 新增维护助手（设备诊断 / 一键修复 / 包管理 / 诊断打包 / 机型下载）\n2. 管理台新增内容管理与云端校验，可一键发布清单\n3. 后端改为本地镜像优先，下载从 150 秒降到 0.02 秒\n4. 新增引导式安装器 YzdSetup.exe（每次打开自动拉最新）",
   "urls": [
-    "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.13/YzdToolbox_v26.13.zip",
-    "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.13/YzdToolbox_v26.13.zip",
-    "https://gh.llkk.cc/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.13/YzdToolbox_v26.13.zip"
+    "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.14/YzdToolbox_v26.14.zip",
+    "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.14/YzdToolbox_v26.14.zip",
+    "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.14/YzdToolbox_v26.14.zip"
   ],
-  "updaterVersion": "1.4",
-  "updaterUrl": "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/YzdUpdater.exe",
-  "updaterMd5": "24952292b868b6f50b8f82173457ecb7",
   "forceUpdate": false
 }
