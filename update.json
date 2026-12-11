@@ -1,6 +1,6 @@
 {
-  "version": "v26.13",
-  "versionCode": 26130000,
+  "version": "v26.12",
+  "versionCode": 26120600,
   "asset": "YzdToolbox_v26.13.zip",
   "size": 228907165,
   "md5": "f633e86470a36435c190be81493e8f87",
@@ -12,5 +12,6 @@
   ],
   "updaterVersion": "1.4",
   "updaterUrl": "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/YzdUpdater.exe",
-  "updaterMd5": "24952292b868b6f50b8f82173457ecb7"
+  "updaterMd5": "24952292b868b6f50b8f82173457ecb7",
+  "forceUpdate": false
 }
