@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "model": "mondrian",
+  "modelName": "Redmi K60",
+  "name": "DowngradePackage.7z",
+  "size": 94769719,
+  "md5": "8cbc27660a49c13addb04edb68ddd01d",
+  "urls": [
+    "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/mondrian_DowngradePackage.7z",
+    "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/mondrian_DowngradePackage.7z",
+    "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/mondrian_DowngradePackage.7z"
+  ],
+  "ablName": "mondrian_abl.elf",
+  "ablSize": 204120,
+  "ablMd5": "dda74f04c0635de448cf6c30615dc0f6",
+  "ablUrls": [
+    "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/mondrian_abl.elf",
+    "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/mondrian_abl.elf",
+    "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/models-v1/mondrian_abl.elf"
+  ]
+}
