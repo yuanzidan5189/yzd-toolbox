@@ -1,0 +1,12 @@
+{
+  "version": "1.2",
+  "fileName": "YzdDevice.exe",
+  "size": 52736,
+  "md5": "cd7b9b9f74e57955305c259cf0a91519",
+  "notes": "维护助手 1.2：新增「下载」页（从我们自己的仓库拉机型小包与工厂 ABL）、本体自更新、源码随仓库发布",
+  "urls": [
+    "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/tools-v1.0/YzdDevice.exe",
+    "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/tools-v1.0/YzdDevice.exe",
+    "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/tools-v1.0/YzdDevice.exe"
+  ]
+}
