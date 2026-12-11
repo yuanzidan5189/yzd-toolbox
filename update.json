@@ -1,14 +1,14 @@
-{
-  "version": "v26.14",
-  "versionCode": 26140100,
-  "asset": "YzdToolbox_v26.14.zip",
-  "size": 227689739,
-  "md5": "339a5e76687484d7830a8b12b3a71db0",
-  "notes": "v26.14\n1. 新增维护助手（设备诊断 / 一键修复 / 包管理 / 诊断打包 / 机型下载）\n2. 管理台新增内容管理与云端校验，可一键发布清单\n3. 后端改为本地镜像优先，下载从 150 秒降到 0.02 秒\n4. 新增引导式安装器 YzdSetup.exe（每次打开自动拉最新）",
-  "urls": [
-    "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.14/YzdToolbox_v26.14.zip",
-    "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.14/YzdToolbox_v26.14.zip",
-    "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.14/YzdToolbox_v26.14.zip"
-  ],
-  "forceUpdate": false
+﻿{
+    "version":  "v26.15",
+    "versionCode":  261500,
+    "asset":  "YzdToolbox_v26.15.zip",
+    "size":  227696382,
+    "md5":  "84129b17c9c2c39bd4854df03cfcfea9",
+    "notes":  "v26.15\n1. 打包时间 2026-12-11 18:32\n2. 内容见 YzdToolbox 目录",
+    "urls":  [
+                 "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.15/YzdToolbox_v26.15.zip",
+                 "https://gh-proxy.org/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.15/YzdToolbox_v26.15.zip",
+                 "https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.15/YzdToolbox_v26.15.zip"
+             ],
+    "forceUpdate":  false
 }
