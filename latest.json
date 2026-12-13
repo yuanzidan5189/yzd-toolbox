@@ -1,9 +1,9 @@
 {
   "version": "v26.12.1",
   "url": "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe",
-  "size": 414895743,
-  "sha256": "734790c7794ce25839accd2d6217d941f4fa80bf9208d6c13fcc8b06867ef8bb",
-  "notes": "袁紫淡工具箱 v26.12.1\n- 关于页感谢/原作者文案改为袁紫淡\n- 主页与标题品牌替换完成\n- 已移除赞助内容与收款码\n- 首次启动需输入口令，之后不再提示",
+  "size": 414988492,
+  "sha256": "b05715d55920049aebcac75627ef992073732015eb256570d3db046d08079553",
+  "notes": "袁紫淡工具箱 v26.12.1\n- 恢复真实 adb / fastboot（移除模拟设备桩）\n- 关于页与主页文案改为袁紫淡\n- 已移除赞助内容与收款码\n- 首次启动需输入口令，之后不再提示",
   "mirrors": [
     "https://ghfast.top/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe",
     "https://gh-proxy.com/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe",
