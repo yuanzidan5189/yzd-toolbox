@@ -1,9 +1,9 @@
 {
   "version": "v26.12.1",
   "url": "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe",
-  "size": 414984294,
-  "sha256": "18d037a28d5a94e89b8c739f1cfcba852ec971e6a5013e8d5d0a12e7b2733844",
-  "notes": "袁紫淡工具箱 v26.12.1\n- 自制安装包\n- 已移除赞助内容\n- 开机自动同步服务器地址",
+  "size": 414849257,
+  "sha256": "7c0849650ee324b3b2e66926338b52b10e86e5f0c868bf93d3a65cb51d76d537",
+  "notes": "袁紫淡工具箱 v26.12.1\n- 修复启动验证弹窗里的旧群号与旧站点名\n- 关于页文案改为袁紫淡\n- 已移除赞助内容\n- 开机自动同步服务器地址",
   "mirrors": [
     "https://ghfast.top/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe",
     "https://gh-proxy.com/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe",
@@ -24,5 +24,5 @@
   ],
   "port": 11451,
   "probe": "/api/v1/content/Password",
-  "updated": "2026-12-13 13:42:29"
+  "updated": "2026-12-13 13:51:28"
 }
