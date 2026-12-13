@@ -1,9 +1,9 @@
 {
   "version": "v26.12.1",
   "url": "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe",
-  "size": 414881665,
-  "sha256": "6fb4f66a453257949c43e2bbc6cbe8c67aaebb8d37c240260306768b333242b7",
-  "notes": "袁紫淡工具箱 v26.12.1\n- 修正主页/关于页文案（战神 -> 袁紫淡）\n- 安装包入口改为品牌启动器\n- 已移除赞助内容与收款码\n- 首次启动需输入口令，之后不再提示",
+  "size": 414895743,
+  "sha256": "734790c7794ce25839accd2d6217d941f4fa80bf9208d6c13fcc8b06867ef8bb",
+  "notes": "袁紫淡工具箱 v26.12.1\n- 关于页感谢/原作者文案改为袁紫淡\n- 主页与标题品牌替换完成\n- 已移除赞助内容与收款码\n- 首次启动需输入口令，之后不再提示",
   "mirrors": [
     "https://ghfast.top/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe",
     "https://gh-proxy.com/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe",
@@ -24,5 +24,5 @@
   ],
   "port": 11451,
   "probe": "/api/v1/content/Password",
-  "updated": "2026-12-13 14:05:32"
+  "updated": "2026-12-13 14:15:43"
 }
