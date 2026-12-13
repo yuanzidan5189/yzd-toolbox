@@ -1,0 +1,10 @@
+{
+    "version":  "v26.12.1",
+    "url":  "https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe",
+    "size":  414984294,
+    "sha256":  "18d037a28d5a94e89b8c739f1cfcba852ec971e6a5013e8d5d0a12e7b2733844",
+    "notes":  "袁紫淡工具箱 v26.12.1\n- 自制安装包\n- 已移除赞助内容\n- 开机自动同步服务器地址",
+    "mirrors":  [
+                    "https://ghfast.top/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe https://gh-proxy.com/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe https://ghproxy.net/https://github.com/yuanzidan5189/yzd-toolbox/releases/download/v26.12.1/Setup.exe"
+                ]
+}
