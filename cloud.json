@@ -12,8 +12,8 @@
   "announcements": [
     {
       "severity": "Success",
-      "title": "袁紫淡工具箱",
-      "message": "已连接官方服务器，欢迎使用。",
+      "title": "袁紫淡工具箱 v26.12.1",
+      "message": "首次使用请向群主获取口令；安装后自动连接官方服务器。",
       "isClosable": true,
       "icon": "Success"
     }
@@ -24,5 +24,5 @@
   ],
   "port": 11451,
   "probe": "/api/v1/content/Password",
-  "updated": "2026-12-13 14:03:48"
+  "updated": "2026-12-13 14:05:32"
 }
