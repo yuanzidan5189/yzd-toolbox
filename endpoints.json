@@ -1,9 +1,8 @@
 {
-  "updated": "2026-12-13 13:41:08",
+  "updated": "2026-12-14 10:43:52",
   "port": 11451,
   "probe": "/api/v1/content/Password",
   "endpoints": [
-    "http://[2408:825c:7e21:9645:cfa9:1bc9:2c6a:d015]:11451",
-    "http://[2408:825c:7e21:9645::afa]:11451"
+    "http://[2408:825c:7e21:e4a1:bc1:a802:2bd4:daf8]:11451"
   ]
 }
